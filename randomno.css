@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    background-color: lightgray;
+}
+#myButton{
+    cursor: pointer;
+    background-color:beige;
+    font-size: 3em;
+}
+#myButton:hover{
+    background-color: blue;
+}
+.Labels{
+    font-size: 3em;
+}

@@ -1,0 +1,19 @@
+function fetchUserData(){
+    return new Promise((resolve,reject)=>{
+        setTimeout(()=>{
+            reject({name:"chaicode",url:"https://chaicode.com"})
+            // resolve({name:"chaicode",url:"https://chaicode.com"})
+
+        },3000);
+    })
+}
+async function getUserData(){
+    try{
+        console.log(`Fetching user data....`);
+        const userData=await fetchUserData();
+        console.log("user Data fetched succeesfully");
+    }catch(error){
+        console.log("error fetching data",error);
+    }
+}
+getUserData()

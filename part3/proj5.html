@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="proj5.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Quiz App</h1>
+    <form id="quiz-form">
+
+      <!-- Question 1 -->
+      <div class="question-page" id="q1">
+        <p>1. What is the Capital of India?</p>
+        <label><input type="radio" name="q1" value="Delhi" /> Delhi</label><br />
+        <label><input type="radio" name="q1" value="Mumbai" /> Mumbai</label><br />
+        <label><input type="radio" name="q1" value="Lucknow" /> Lucknow</label><br />
+        <label><input type="radio" name="q1" value="Amravati" /> Amravati</label><br />
+        <button type="button" class="next-btn">Next</button>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="question-page" id="q2" style="display:none;">
+        <p>2. What is the Capital of France?</p>
+        <label><input type="radio" name="q2" value="Delhi" /> Delhi</label><br />
+        <label><input type="radio" name="q2" value="Paris" /> Paris</label><br />
+        <label><input type="radio" name="q2" value="Dhaka" /> Dhaka</label><br />
+        <label><input type="radio" name="q2" value="Amravati" /> Amravati</label><br />
+        <button type="button" class="next-btn">Next</button>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="question-page" id="q3" style="display:none;">
+        <p>3. What is the Capital of Pakistan?</p>
+        <label><input type="radio" name="q3" value="Delhi" /> Delhi</label><br />
+        <label><input type="radio" name="q3" value="Mumbai" /> Mumbai</label><br />
+        <label><input type="radio" name="q3" value="Islamabad" /> Islamabad</label><br />
+        <label><input type="radio" name="q3" value="Amravati" /> Amravati</label><br />
+        <button type="button" class="next-btn">Next</button>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="question-page" id="q4" style="display:none;">
+        <p>4. What is the Capital of Bangladesh?</p>
+        <label><input type="radio" name="q4" value="Delhi" /> Delhi</label><br />
+        <label><input type="radio" name="q4" value="Dhaka" /> Dhaka</label><br />
+        <label><input type="radio" name="q4" value="Lucknow" /> Lucknow</label><br />
+        <label><input type="radio" name="q4" value="Amravati" /> Amravati</label><br />
+        <button type="button" class="next-btn">Next</button>
+      </div>
+
+      <!-- Question 5 -->
+      <div class="question-page" id="q5" style="display:none;">
+        <p>5. What is the Capital of Uttar Pradesh?</p>
+        <label><input type="radio" name="q5" value="Delhi" /> Delhi</label><br />
+        <label><input type="radio" name="q5" value="Mumbai" /> Mumbai</label><br />
+        <label><input type="radio" name="q5" value="Lucknow" /> Lucknow</label><br />
+        <label><input type="radio" name="q5" value="Amravati" /> Amravati</label><br />
+        <button type="submit">Submit Quiz</button>
+      </div>
+
+    </form>
+
+    <div id="result" style="margin-top: 20px; font-weight: bold;"></div>
+  </div>
+
+  <script src="./proj5.js"></script>
+</body>
+</html>

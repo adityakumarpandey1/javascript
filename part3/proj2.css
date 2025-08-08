@@ -1,0 +1,10 @@
+.center-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('api.webp'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}

@@ -1,0 +1,20 @@
+#countLabel{
+    font-size: 10em;
+    text-align: center;
+    display: block;
+}
+#btnContainer{
+    text-align: center;
+}
+.Buttons{
+     padding: 10px 20px;
+    font-size: 1.5em;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.Buttons:hover{
+    background-color: aqua;
+}
+body {
+    background-color: lightgray; 
+}

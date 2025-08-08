@@ -1,0 +1,13 @@
+body{
+    text-align: center;
+    background-color: lightgreen;
+}
+#myButton{
+    font-size: 1.5em;
+}
+#myButton:hover{
+    background-color: bisque;
+}
+#label2{
+    font-size: 3em;
+}
